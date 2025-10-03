@@ -6,11 +6,7 @@
 */
 
 #include <unistd.h>
-
-void my_putchar4(char c)
-{
-    write(1, &c, 1);
-}
+#include "../../include/my.h"
 
 int my_isneg(int n)
 {
