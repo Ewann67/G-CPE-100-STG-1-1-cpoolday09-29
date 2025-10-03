@@ -10,7 +10,7 @@
 
 char *my_strcat(char *dest, char const *src)
 {
-    int l = my_strlen70(dest);
+    int l = my_strlen(dest);
 
     for (int i = 0; src[i] != '\0'; i++) {
         dest[l + i] = src[i];
