@@ -6,16 +6,7 @@
 */
 
 #include <unistd.h>
-
-int my_strlen70(char const *str)
-{
-    int x = 0;
-
-    for (int i = 0; str[i] != '\0'; i++){
-        x++;
-    }
-    return x;
-}
+#include "../../include/my.h"
 
 char *my_strcat(char *dest, char const *src)
 {
