@@ -6,13 +6,9 @@
 */
 
 #include <unistd.h>
-
-void my_putchar4(char c)
-{
-    write(1, &c, 1);
-}
+#include "../../include/my.h"
 
 void put_nbr(int nb)
 {
-    my_putchar4(nb + '0');
+    my_putchar(nb + '0');
 }
